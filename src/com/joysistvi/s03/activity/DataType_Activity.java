@@ -13,15 +13,18 @@ public class DataType_Activity {
         double h2oMolSz = 0.00000028; //The Size of Water molecule in millimeter
         String fullName = "Julius Christian N. Santos"; //Developers Full Name
 
-        System.out.println("Full Name (String): " + fullName);
-        System.out.println("Present Today (boolean): " + isPresent);
-        System.out.println("Peso Sign (char): " + pesoSign);
-        System.out.println("Allowance (short): " + pesoSign + allowance);
-        System.out.println("Rice Meal (byte): " + pesoSign + riceMeal);
+        System.out.println("==============================================================");
+        System.out.println("                    JAVA DATA TYPES ACTIVITY                  ");
+        System.out.println("==============================================================");
+        System.out.println("Full Name (String)             : " + fullName);
+        System.out.println("Present Today (boolean)        : " + isPresent);
+        System.out.println("Peso Sign (char)               : " + pesoSign);
+        System.out.println("Allowance (short)              : " + pesoSign + allowance);
+        System.out.println("Rice Meal (byte)               : " + pesoSign + riceMeal);
         System.out.println("Dollar to Peso Exchange (float): " + pesoSign + pesoDollar);
-        System.out.println("Philippine's Debt (long): " + pesoSign + phDebt);
-        System.out.println("Philippine Population (int): " + phPopulation);
-        System.out.println("H20 Molecule Size (double): " + h2oMolSz + "mm");
+        System.out.println("Philippine's Debt (long)       : " + pesoSign + phDebt);
+        System.out.println("Philippine Population (int)    : " + phPopulation);
+        System.out.println("H20 Molecule Size (double)     : " + h2oMolSz + "mm");
 
     }
 }
